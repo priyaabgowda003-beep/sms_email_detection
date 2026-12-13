@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Check SMS{% endblock %}
+{% block content %}
+<section class="panel">
+    <h1>Check an SMS message</h1>
+    <form method="post" class="detector-form">
+        <label for="message">SMS text</label>
+        <textarea id="message" name="message" rows="7" required></textarea>
+        <button type="submit">Analyze SMS</button>
+    </form>
+</section>
+{% endblock %}

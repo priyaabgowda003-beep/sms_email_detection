@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+    <h1>SMS, email, and URL threat detector</h1>
+    <p>Use machine-learning classifiers for message text and Google Web Risk to check links.</p>
+</section>
+<section class="cards">
+    <a class="card" href="{{ url_for('sms') }}">
+        <h2>Check SMS</h2>
+        <p>Classify a text message as spam or legitimate.</p>
+    </a>
+    <a class="card" href="{{ url_for('email') }}">
+        <h2>Check email</h2>
+        <p>Analyze subject and body, including URLs in the message.</p>
+    </a>
+    <a class="card" href="{{ url_for('url') }}">
+        <h2>Check URL</h2>
+        <p>Query Google Web Risk for known threats.</p>
+    </a>
+</section>
+{% endblock %}

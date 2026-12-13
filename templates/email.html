@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Check Email{% endblock %}
+{% block content %}
+<section class="panel">
+    <h1>Check an email</h1>
+    <form method="post" class="detector-form">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text">
+
+        <label for="body">Email body</label>
+        <textarea id="body" name="body" rows="9"></textarea>
+
+        <p class="or">OR paste a complete raw email</p>
+        <label for="raw_email">Raw email</label>
+        <textarea id="raw_email" name="raw_email" rows="9"></textarea>
+
+        <button type="submit">Analyze email</button>
+    </form>
+</section>
+{% endblock %}
